@@ -6,20 +6,7 @@
     <description>New and changed concerts from the official Game Concerts site.</description>
     <language>en</language>
     <link href="https://zapbr.github.io/zelda/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 10 Dec 2026 09:36:30 GMT</lastBuildDate>
-    <item>
-      <title>SAN FRANCISCO, CA — 2027-10-01 — TBA</title>
-      <link>https://zelda.gameconcerts.com/</link>
-      <guid isPermaLink="false">zelda-25d6465292777720d21b</guid>
-      <description>Country: USA
-City: SAN FRANCISCO, CA
-Date: 2027-10-01
-Time: TBA
-Orchestra: San Francisco Symphony Davies Symphony Hall
-Venue: on sale 29 Mar 2027</description>
-      <pubDate>Thu, 10 Dec 2026 09:36:30 GMT</pubDate>
-      <category>USA</category>
-    </item>
+    <lastBuildDate>Fri, 11 Dec 2026 03:26:29 GMT</lastBuildDate>
     <item>
       <title>CHICAGO, IL — 2027-02-22 — 7:30 PM</title>
       <link>https://zelda.gameconcerts.com/</link>
@@ -604,6 +591,19 @@ Orchestra: Royal Scottish National Orchestra Glasgow Royal Concert Hall
 Venue: sold out</description>
       <pubDate>Sat, 18 Sep 2027 00:00:00 GMT</pubDate>
       <category>UK</category>
+    </item>
+    <item>
+      <title>SAN FRANCISCO, CA — 2027-10-01 — TBA</title>
+      <link>https://zelda.gameconcerts.com/</link>
+      <guid isPermaLink="false">zelda-25d6465292777720d21b</guid>
+      <description>Country: USA
+City: SAN FRANCISCO, CA
+Date: 2027-10-01
+Time: TBA
+Orchestra: San Francisco Symphony Davies Symphony Hall
+Venue: on sale 29 Mar 2027</description>
+      <pubDate>Fri, 01 Oct 2027 00:00:00 GMT</pubDate>
+      <category>USA</category>
     </item>
     <item>
       <title>NEW YORK, NY — 2027-10-09 — 8 PM</title>
